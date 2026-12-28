@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onebitos"
+version = "1.0.0"
+description = "A 128x64 desk display that the computer draws and an Arduino shows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["pyserial>=3.5", "pillow>=10"]
+
+[project.scripts]
+onebitos = "onebitos.__main__:main"
+
+[tool.setuptools]
+packages = ["onebitos"]
